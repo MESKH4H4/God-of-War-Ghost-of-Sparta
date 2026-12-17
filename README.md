@@ -174,9 +174,3 @@ The dump contains original, non-upscaled textures. It is **not a sixth playable 
 ## Related project
 
 [God of War: Chains of Olympus – HD Texture Pack](https://github.com/MESKH4H4/God-of-War-Chains-of-Olympus)
-
-## Disclaimer
-
-This is an unofficial fan-made texture replacement project. It is not affiliated with or endorsed by Sony Interactive Entertainment, Ready at Dawn or Santa Monica Studio. Original game assets, artwork, trademarks and characters belong to their respective rights holders.
-
-No game ISO, executable or emulator is included. You must provide your own copy of the game. The original texture dump is supplied as a modding resource; this project does not grant ownership of or a license to the underlying copyrighted game assets.
