@@ -133,7 +133,6 @@ A high rendering resolution helps reveal the increased texture detail, but requi
 
 - Original game lighting, bloom, fog, blur and other rendering effects remain unchanged. Some scenes naturally show less improvement than others.
 - Minor seams or compression differences may remain in certain KTX2 textures. Selective mipmap removal was used to reduce visible artifacts in selected interfaces and galleries.
-- During testing with PPSSPP 2.0, abnormal green coloration and a progression freeze were observed around the Scylla encounter, including with texture replacement disabled. The same issue was not observed in the author's tests on PPSSPP 1.20.4. This is a reported compatibility observation, not a claim that every PPSSPP 2.0 installation is affected.
 - The five editions were tested by the author, but this does not establish compatibility with every device, rendering backend or game region.
 
 ## Technical details
