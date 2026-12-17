@@ -1,0 +1,28 @@
+GOD OF WAR: GHOST OF SPARTA — COMPARADOR DE TEXTURAS
+
+TESTE LOCAL
+1. Extraia todo o ZIP para uma pasta.
+2. Abra index.html com Chrome, Edge ou Firefox.
+3. Escolha uma cena e as duas variantes. Use o deslizador ou lado a lado.
+4. Use + / - para zoom e arraste a imagem ampliada para mover as duas juntas.
+   No modo deslizador, arrastar perto da divisão move o divisor, não o zoom.
+5. EN / PT-BR alterna o idioma. A página começa em inglês.
+6. Tela cheia e sair da tela cheia estão disponíveis no comparador.
+
+PUBLICAÇÃO (ETAPA POSTERIOR)
+O site é estático: index.html, style.css, app.js, Screenshots/ e thumbs/.
+Não exige Node, Python, CDN, backend, banco de dados ou instalação.
+Quando criar o repositório, publique os arquivos na raiz da branch main e
+configure GitHub Pages para essa branch e pasta / (root).
+Não envie o ZIP inteiro como um arquivo do site: envie seu conteúdo extraído.
+Não coloque os RARs no repositório do site; eles pertencem à seção Releases.
+A página ainda não inclui link de download pois a release não existe.
+
+IMAGENS
+As 66 capturas PNG originais foram copiadas sem alteração. Somente as onze
+miniaturas de navegação foram reduzidas e salvas como WebP. As cenas são
+identificadas pelo sufixo numérico original. Os caminhos são relativos e
+sensíveis a maiúsculas/minúsculas no GitHub Pages.
+
+A página registra o aviso sobre PPSSPP 2.0 com base no teste do autor,
+sem assumir que todas as máquinas ou configurações são afetadas.

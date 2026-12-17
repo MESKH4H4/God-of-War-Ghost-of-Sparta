@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare six versions of God of War: Ghost of Sparta in eleven scenes, captured in PPSSPP at 4× rendering resolution.">
+<title>Ghost of Sparta — HD Texture Comparison</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<main class="shell">
+<header class="masthead"><div class="topline"><span class="eyebrow">MESKH4H4 / TEXTURE PROJECTS</span><div class="languages" aria-label="Language"><button id="en" aria-pressed="true">EN</button><button id="pt" aria-pressed="false">PT-BR</button></div></div><div class="brand"><div class="omega" aria-hidden="true">Ω</div><div><h1>God of War<span>Ghost of Sparta</span></h1><p class="subtitle" data-t="subtitle">HD texture pack · Interactive comparison</p></div></div><div class="meta"><span>UCES01401</span><span data-t="meta">11 scenes · 6 variants · 4× rendering</span></div></header>
+<section class="workspace" aria-labelledby="sceneTitle">
+<div class="sectionhead"><div><div class="eyebrow" data-t="sceneLabel">SELECTED SCENE</div><h2 id="sceneTitle">01 / Main menu</h2></div><div class="nav"><button id="prev" aria-label="Previous scene">‹</button><span id="sceneCount">01 / 11</span><button id="next" aria-label="Next scene">›</button></div></div>
+<div class="pair"><label><span data-t="left">LEFT VERSION</span><select id="left"></select></label><button id="swap" title="Swap versions" aria-label="Swap versions">⇄</button><label><span data-t="right">RIGHT VERSION</span><select id="right"></select></label></div>
+<div class="toolbar"><div class="modes"><button id="wipe" aria-pressed="true" data-t="wipe">Slider</button><button id="side" aria-pressed="false" data-t="side">Side by side</button></div><div class="zoom"><button id="minus" aria-label="Zoom out">−</button><output id="zoomValue">100%</output><button id="plus" aria-label="Zoom in">+</button><button id="reset" data-t="reset">Reset</button><button id="full" data-t="full">Fullscreen</button></div></div>
+<div id="view" class="view" aria-busy="true"><div id="stage" class="stage" tabindex="0" aria-label="Screenshot comparison"><div class="pane pane-left"><img id="imageL" alt="" draggable="false"></div><div class="pane pane-right"><img id="imageR" alt="" draggable="false"></div><div id="line" class="line" aria-hidden="true"><span>‹ ›</span></div><span class="tag tag-left" id="tagL"></span><span class="tag tag-right" id="tagR"></span></div><div id="status" class="status" role="status">Loading…</div><div id="rangeRow" class="range-row"><span data-t="left">LEFT VERSION</span><input id="split" type="range" min="0" max="100" value="50" aria-label="Comparison divider"><span data-t="right">RIGHT VERSION</span></div></div>
+<p class="hint" id="hint"></p>
+<div class="presets" id="presets"></div>
+</section>
+<section class="scenes"><div class="sectionhead"><div><div class="eyebrow" data-t="browse">BROWSE THE GALLERY</div><h2 data-t="scenes">Choose a scene</h2></div><span class="muted" data-t="thumbNote">HD PNG previews</span></div><div id="sceneGrid" class="scene-grid"></div></section>
+<section class="notes"><div><h2 data-t="about">About the comparisons</h2><p data-t="note1">The original PSP version is rendered at 4× with texture replacement disabled. The five packs are compared at the same rendering scale. Animated lighting, rain and effects may vary slightly between captures.</p><p data-t="note2">PNG preserves the produced texture pixels; KTX2 uses lossy UASTC compression and selective mipmaps. Vivid Images changes the color treatment. The PSP Upscaled edition uses PSP textures rather than the PS3-based HD sources.</p></div><div><h2 data-t="compat">Compatibility note</h2><p data-t="note3">The author observed abnormal green coloration and a progression freeze after Scylla in PPSSPP 2.0, even without texture replacement. The same issue was not observed in 1.20.4. This is separate from the texture packs.</p><p data-t="note4">Original lighting, bloom and blur may hide texture improvements. Small seams may remain in some KTX2 interfaces.</p></div></section>
+<footer><span>MESKH4H4 · 2026</span><span data-t="footer">Unofficial fan-made texture project. Game and artwork belong to their respective owners.</span></footer>
+</main><noscript>Enable JavaScript to use the comparison. Ative o JavaScript para usar o comparador.</noscript>
+</body></html>
